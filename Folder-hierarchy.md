@@ -6,7 +6,8 @@ the name of the folders need to be on lower case and using hyphen for spacing (n
 
 example:
 > pages
-> 404;
+
+> 404
 > > home;
 > > login
 >> professional
