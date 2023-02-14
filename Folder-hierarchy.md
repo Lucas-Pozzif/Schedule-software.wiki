@@ -70,15 +70,15 @@ return(
 
 Folder structure example
 * buttons
-   *item-button
-      *header
-         *item-button-header.css
-         *item-button-header.jsx //The header name is IBHeader (check component naming for more information)
-      *footer
-         *item-button-header.css
-         *item-button-footer.jsx //The footer name is IBFooter
-      *item-button.css
-      *item-button.jsx //The item button name is ItemButton
+   - item-button
+      - header
+         - item-button-header.css
+         - item-button-header.jsx //The header name is IBHeader (check component naming for more information)
+      - footer
+         - item-button-header.css
+         - item-button-footer.jsx //The footer name is IBFooter
+      - item-button.css
+      - item-button.jsx //The item button name is ItemButton
 
 
 ### Data
