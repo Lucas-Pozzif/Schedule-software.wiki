@@ -43,7 +43,8 @@ Because of this the components folder exists, and it also have its own subfolder
 * The code functions will go above the main function on the main file, functions inside specific parts of the code, as header or sidebar can be used but must be avoided
 * it should be no functions declared inside the main function. this structure is forbidden
 * if a anonymous function has more than one single line, it must be converted into a real function
-* the main function must return a defined code, and there must be no conditions or javascript methods on it, but other functions are allowed to use this structure
+* the main function must return a defined code, and there must be no conditions or javascript methods on it, but other functions are allowed to use this structure.
+
 wrong:
 ```
 return(
@@ -66,3 +67,7 @@ return(
    </div>
 )
 ```
+
+### Data
+
+All database related files, the backend code must be here as well
