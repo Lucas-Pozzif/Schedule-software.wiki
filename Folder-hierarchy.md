@@ -69,7 +69,8 @@ return(
 ```
 
 Folder structure example
-> - components
+```
+- components
    - buttons
       - item-button
          - header
@@ -80,7 +81,7 @@ Folder structure example
             - item-button-footer.jsx //The footer name is `IBFooter`
          - item-button.css
          - item-button.jsx //The item button name is `ItemButton`
-
+```
 
 ### Data
 
