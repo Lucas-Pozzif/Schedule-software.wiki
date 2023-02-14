@@ -87,5 +87,8 @@ Folder structure example
 
 All database related files, the backend code must be here as well
 
-This folder will have two subfolders:
-* data-management
+not decided yet
+
+### Functions
+
+functions that appear in more than one page
