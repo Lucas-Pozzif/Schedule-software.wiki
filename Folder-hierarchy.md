@@ -47,6 +47,7 @@ Because of this the components folder exists, and it also have its own subfolder
 wrong:
 `
 return(
+`
 <div>
    {
       //this is not allowed, the list.map() should be a separated element
@@ -57,7 +58,6 @@ return(
 </div>
 
 )
-`
 correct:
 `
 return(
