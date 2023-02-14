@@ -47,22 +47,22 @@ Because of this the components folder exists, and it also have its own subfolder
 wrong:
 ```
 return(
-<div>
-   {
-      //this is not allowed, the list.map() should be a separated element
-      list.map((item)=>{
-         return (<p> {item} </p>)
+   <div>
+      {
+         //this is not allowed, the list.map() should be a separated element
+         list.map((item)=>{
+            return (<p> {item} </p>)
+         }
       }
-   }
-</div>
+   </div>
 )
 ```
 
 correct:
-`
+```
 return(
-<div>
-   <ItemList list={list} />
-</div>
+   <div>
+      <ItemList list={list} />
+   </div>
 )
-`
+```
