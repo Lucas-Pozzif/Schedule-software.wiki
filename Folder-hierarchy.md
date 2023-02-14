@@ -45,16 +45,18 @@ Because of this the components folder exists, and it also have its own subfolder
 * if a anonymous function has more than one single line, it must be converted into a real function
 * the main function must return a defined code, and there must be no conditions or javascript methods on it, but other functions are allowed to use this structure
 wrong:
-`return(`
-`<div>`
-`   {`
-`      //this is not allowed, the list.map() should be a separated element`
-`      list.map((item)=>{`
-`         return (<p> {item} </p>)`
-`      }`
-`   }`
-`</div>`
-`)`
+```
+return(
+<div>
+   {
+      //this is not allowed, the list.map() should be a separated element
+      list.map((item)=>{
+         return (<p> {item} </p>)
+      }
+   }
+</div>
+)
+```
 
 correct:
 `
